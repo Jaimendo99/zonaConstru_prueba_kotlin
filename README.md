@@ -22,8 +22,8 @@ Sigue estos pasos para configurar el proyecto y comenzar a trabajar.
 ### 1. Clonar el Repositorio
 Abre una terminal y clona este repositorio en tu máquina local usando el siguiente comando:
 ```bash
-git clone https://github.com/tu-usuario/nombre-del-repositorio.git
-cd nombre-del-repositorio
+git clone https://github.com/Jaimendo99/zonaConstru_prueba_kotlin
+cd zonaConstru_prueba_kotlin
 ```
 
 ### 2. Abrir el Proyecto
