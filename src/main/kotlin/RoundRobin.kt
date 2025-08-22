@@ -2,7 +2,7 @@ package com.zonaconstru
 
 data class Process(
     val processId: String,
-    //TODO
+    //TODO tienes que agregar los otros atributos necesarios
 )
 
 data class RoundRobinInput(
